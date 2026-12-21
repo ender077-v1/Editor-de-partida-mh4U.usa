@@ -1,0 +1,7 @@
+Cómo obtener el APK (sin instalar nada en tu PC):
+1. Crea un repositorio en github.com y sube TODO el contenido de esta carpeta (incluida .github).
+2. Pestaña Actions > "Build APK" > espera ~3-5 min (o Run workflow).
+3. Descarga el artefacto "NamMH4U-apk" (zip con app-debug.apk), instálalo en tu Infinix
+   (permite "instalar apps desconocidas") y listo.
+Alternativa: abre la carpeta en Android Studio > Build > Build APK(s).
+Para actualizar el editor, reemplaza app/src/main/assets/index.html.
